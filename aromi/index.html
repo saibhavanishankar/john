@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AroMi AI | Personalized Agentic Coach</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="chat-sidebar glass">
+            <h1 class="logo">AroMi<span>AI</span></h1>
+            <div id="chatWindow" class="chat-window">
+                <div class="msg ai-msg">Welcome back! I'm your Personal Coach. Before we start, tell me: how did you sleep and are there any physical pains today?</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Talk to your coach..." onkeypress="if(event.key === 'Enter') handleChat()">
+                <button onclick="handleChat()">🚀</button>
+            </div>
+            <div class="terminal-body" id="terminal">
+                <div class="line">> System ready. Personalization engine online.</div>
+            </div>
+        </aside>
+
+        <main class="dashboard">
+            <div class="top-row">
+                <div class="card glass highlight">
+                    <h3><i class="fa-solid fa-brain"></i> Coach's Insight</h3>
+                    <p id="coachingInsight">Awaiting bio-context to generate personalized guidance...</p>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="card glass">
+                    <h3>Adaptive Workout</h3>
+                    <p id="workoutOut" class="dim">Conversational input required...</p>
+                </div>
+                <div class="card glass">
+                    <h3>Nutrition Guidance</h3>
+                    <p id="nutritionOut" class="dim">Macro-pivots pending...</p>
+                </div>
+            </div>
+
+            <div class="tracking glass">
+                <h3>Progress Tracking</h3>
+                <div class="chart-box"><canvas id="fitnessChart"></canvas></div>
+                <div class="metrics">
+                    <div class="m-card">Recovery: <span id="recVal">--</span></div>
+                    <div class="m-card">Stamina: <span id="staVal">--</span></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
